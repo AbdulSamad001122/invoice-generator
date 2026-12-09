@@ -1,12 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Invoice Generator">
-  <!-- Brand tile: same near-black as the app's primary color -->
-  <rect width="64" height="64" rx="14" fill="#171717"/>
-  <!-- Invoice sheet with a folded corner -->
-  <path d="M21 12h15.5L46 21.5V48a4 4 0 0 1-4 4H21a4 4 0 0 1-4-4V16a4 4 0 0 1 4-4z" fill="#fafafa"/>
-  <path d="M36.5 12v6.5a3 3 0 0 0 3 3H46z" fill="#a3a3a3"/>
-  <!-- Line items -->
-  <rect x="22" y="26" width="13" height="3" rx="1.5" fill="#a3a3a3"/>
-  <rect x="22" y="32" width="19" height="3" rx="1.5" fill="#a3a3a3"/>
-  <!-- Total -->
-  <rect x="22" y="41" width="19" height="4" rx="2" fill="#171717"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2b2b30"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="22" y1="11" x2="42" y2="50" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e4e4e7"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <path d="M21 11h22a4 4 0 0 1 4 4v31.6l-3.5-2.5-3.5 2.5-3.5-2.5-3.5 2.5-3.5-2.5-3.5 2.5-3.5-2.5-3.5 2.5V15a4 4 0 0 1 4-4z" fill="url(#sheet)"/>
+  <rect x="25" y="20" width="10" height="3" rx="1.5" fill="#a1a1aa"/>
+  <rect x="25" y="26" width="18" height="3" rx="1.5" fill="#a1a1aa"/>
+  <rect x="25" y="32" width="14" height="3" rx="1.5" fill="#a1a1aa"/>
+  <rect x="25" y="39" width="12" height="4.5" rx="2.25" fill="#18181b"/>
+  <circle cx="47" cy="47" r="9" fill="#10b981" stroke="#141414" stroke-width="2.5"/>
+  <path d="M43.2 47.1l2.6 2.6 5-5.2" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
